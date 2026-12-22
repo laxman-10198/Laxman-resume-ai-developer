@@ -165,13 +165,13 @@ export const projects: Project[] = [
     meta: ["Enterprise / Field Ops", "Binary Semantics"], tags: ["mobile", "web", "realtime"],
     problem: "Field teams need task, location and status updates to stay reliable when connectivity drops and Android restricts background work.",
     solved: [
-      "Offline-first data layer (Room / Hive / WatermelonDB) synced through WorkManager, so field data is never lost.",
-      "Real-time channels over WebSocket/Socket.io and FCM, kept alive with Foreground Services.",
-      "Modular MVVM + Clean Architecture, delivered as Android, Flutter and React Native clients, with a Next.js admin portal.",
-      "Crash and ANR root-cause analysis with Crashlytics, unit tests and a CI/CD pipeline.",
+      "One field app for merchant onboarding, attendance, beat plans, revisits, geofenced activity and employee trails, with role-based dashboards.",
+      "Moving from Java (MVP) to Kotlin Multiplatform and Compose for Android and iOS, with offline-first caching in SQLDelight, Flow and Koin.",
+      "OCR document capture, QR and barcode scanning with ML Kit, background location through WorkManager, FCM alerts and in-app quizzes.",
+      "Crash and ANR root-cause analysis with Crashlytics, plus Play Store releases.",
     ],
-    stack: ["Kotlin", "Flutter", "React Native", "Next.js", "Node.js", "MongoDB", "Socket.io", "FCM", "WorkManager"] },
-  { id: "vcloud", title: "VCloud — Vehicle Tracking Platform",
+    stack: ["Kotlin", "KMP", "Compose", "Java", "Ktor", "Retrofit", "SQLDelight", "Koin", "ML Kit", "WorkManager", "FCM"] },
+  { id: "vcloud", title: "FleetRobo — Vehicle Tracking Platform",
     meta: ["Fleet / Telematics", "Binary Semantics"], tags: ["mobile", "realtime", "web"],
     problem: "Fleet operators need live vehicle positions, boundary alerts and historical trip replay in one dependable app.",
     solved: [
@@ -235,7 +235,7 @@ export const skills = [
 
 export const timeline = [
   { period: "01/2024 — Present", role: "Senior Software Engineer · Tech Lead", company: "Binary Semantics Limited",
-    text: "I lead mobile architecture and AI integration for the RWM and VCloud platforms across Android, Flutter, React Native and a Next.js portal. I own architecture decisions and code reviews, mentor developers, and work with BA, QA and product teams on grooming, estimation and production issues.",
+    text: "I lead mobile architecture and AI integration for the RWM and FleetRobo platforms across Android, Flutter, React Native and a Next.js portal. I own architecture decisions and code reviews, mentor developers, and work with BA, QA and product teams on grooming, estimation and production issues.",
     tags: ["Tech Lead", "AI / Claude API", "Android", "Flutter", "React Native", "Next.js", "Node.js"] },
   { period: "11/2023 — 12/2023", role: "Senior Android Developer (Freelance)", company: "Laximo Tech Solutions Pvt Ltd", text: "", tags: [] as string[] },
   { period: "06/2021 — 10/2023", role: "Software Engineer — Mobile", company: "Mobulous Technologies Pvt. Ltd.",
