@@ -1,0 +1,4 @@
+:HL["/Laxman-resume-ai-developer/_next/static/chunks/33nrlbxn1x0yq.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"HVhwyGaiKy-9OwBw0-HTv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
