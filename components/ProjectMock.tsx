@@ -51,6 +51,25 @@ export default function ProjectMock({ id }: { id: Project["id"] }) {
           <circle cx="280" cy="45" r="5" className="m-warn" />
         </svg>
       );
+    case "pathshala":
+      return (
+        <svg viewBox="0 0 320 200" className="mock">
+          <rect x="14" y="16" width="196" height="168" rx="12" className="m-frame" />
+          <rect x="26" y="28" width="172" height="96" rx="8" className="m-map" />
+          <circle cx="112" cy="64" r="15" className="m-accent" />
+          <path d="M84 116 a28 26 0 0 1 56 0 z" className="m-accent" />
+          <circle cx="38" cy="40" r="4" fill="#e5484d" />
+          <rect x="26" y="134" width="52" height="38" rx="7" className="m-bot" /><circle cx="52" cy="153" r="7" className="m-ok" />
+          <rect x="86" y="134" width="52" height="38" rx="7" className="m-bot" /><circle cx="112" cy="153" r="7" className="m-warn" />
+          <rect x="146" y="134" width="52" height="38" rx="7" className="m-bot" /><circle cx="172" cy="153" r="7" className="m-ok" />
+          <rect x="222" y="16" width="84" height="168" rx="12" className="m-frame" />
+          <rect x="234" y="32" width="60" height="8" rx="4" className="m-accent" />
+          <circle cx="240" cy="62" r="5" className="m-ok" /><rect x="251" y="59" width="43" height="6" rx="3" className="m-line" />
+          <circle cx="240" cy="84" r="5" className="m-ok" /><rect x="251" y="81" width="36" height="6" rx="3" className="m-line" />
+          <circle cx="240" cy="106" r="5" className="m-warn" /><rect x="251" y="103" width="40" height="6" rx="3" className="m-line" />
+          <rect x="234" y="150" width="60" height="18" rx="9" className="m-accent" />
+        </svg>
+      );
     case "drlive":
       return (
         <svg viewBox="0 0 320 200" className="mock">
