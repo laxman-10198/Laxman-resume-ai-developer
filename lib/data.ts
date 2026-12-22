@@ -148,6 +148,7 @@ export type Project = {
   problem: string;
   solved: string[];
   stack: string[];
+  link?: string;
 };
 
 export const projects: Project[] = [
@@ -179,7 +180,7 @@ export const projects: Project[] = [
       "Geofencing to flag vehicles entering or leaving defined zones, plus BLE device integration.",
       "Trip playback that rebuilds historical routes, with a React.js fleet dashboard.",
     ],
-    stack: ["React Native", "TypeScript", "Redux Saga", "GPS", "Geofencing", "WebSocket", "react-native-maps"] },
+    stack: ["Native Android", "GPS", "Geofencing", "WebSocket", "BLE"], link: "https://play.google.com/store/apps/details?id=com.bsl.fleetrobo" },
   { id: "drlive", title: "Dr.Live — Telemedicine Platform",
     meta: ["Healthcare", "Mobulous"], tags: ["mobile"],
     problem: "Doctor–patient consultations must keep audio and video stable through permission prompts, calls and other interruptions.",
