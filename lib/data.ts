@@ -140,7 +140,7 @@ export const process = [
 ];
 
 export type Project = {
-  id: "ai" | "rwm" | "vcloud" | "drlive" | "rpay";
+  id: "ai" | "rwm" | "vcloud" | "pathshala" | "drlive" | "rpay";
   title: string;
   meta: [string, string];
   tags: string[];
@@ -181,6 +181,16 @@ export const projects: Project[] = [
       "Trip playback that rebuilds historical routes on the map.",
     ],
     stack: ["Native Android", "GPS", "Geofencing", "WebSocket", "BLE"], link: "https://play.google.com/store/apps/details?id=com.bsl.fleetrobo" },
+  { id: "pathshala", title: "Laximo Pathshala — Online Learning Platform",
+    meta: ["EdTech", "Personal Project"], tags: ["mobile", "web", "ai", "realtime"],
+    problem: "Students and teachers need one place for courses, live classes, practice and progress tracking.",
+    solved: [
+      "Solo learning project: planning, UI/UX, development, bug fixing and deployment.",
+      "Website, student and teacher portals, admin panel and an Android app on one Node.js API.",
+      "Live classes with LiveKit, quizzes, homework, certificates and Razorpay payments.",
+      "AI practice for students built on the Claude API.",
+    ],
+    stack: ["React", "React Native", "Node.js", "Express", "MongoDB", "LiveKit", "Razorpay", "Claude API", "AWS S3", "Docker"], link: "https://play.google.com/store/apps/details?id=com.laximo.pathshala" },
   { id: "drlive", title: "Dr.Live — Telemedicine Platform",
     meta: ["Healthcare", "Mobulous"], tags: ["mobile"],
     problem: "Doctor–patient consultations must keep audio and video stable through permission prompts, calls and other interruptions.",
@@ -238,7 +248,6 @@ export const timeline = [
   { period: "01/2024 — Present", role: "Senior Software Engineer · Tech Lead", company: "Binary Semantics Limited",
     text: "I lead mobile architecture and AI integration for the RWM and FleetRobo platforms across Android, Flutter, React Native and a Next.js portal. I own architecture decisions and code reviews, mentor developers, and work with BA, QA and product teams on grooming, estimation and production issues.",
     tags: ["Tech Lead", "AI / Claude API", "Android", "Flutter", "React Native", "Next.js", "Node.js"] },
-  { period: "11/2023 — 12/2023", role: "Senior Android Developer (Freelance)", company: "Laximo Tech Solutions Pvt Ltd", text: "", tags: [] as string[] },
   { period: "06/2021 — 10/2023", role: "Software Engineer — Mobile", company: "Mobulous Technologies Pvt. Ltd.",
     text: "Built production healthcare and fintech apps (Dr.Live, RPay): video consultations, payment gateways, real-time transactions and modular, testable codebases.",
     tags: ["Kotlin", "Flutter", "React Native", "Agora", "Payments"] },
