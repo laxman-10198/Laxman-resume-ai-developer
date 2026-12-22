@@ -45,6 +45,7 @@ export default function Work() {
                 <p className="problem"><b>Problem:</b> {p.problem}</p>
                 <ul className="solved">{p.solved.map((s) => <li key={s}>{s}</li>)}</ul>
                 <div className="stack">{p.stack.map((s) => <span key={s}>{s}</span>)}</div>
+                {p.link && <p><a href={p.link} target="_blank" rel="noopener" style={{ color: "var(--glow)", fontWeight: 600 }}>View on Google Play →</a></p>}
               </div>
             </Reveal>
           ))}
